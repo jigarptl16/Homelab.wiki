@@ -1,1 +1,11 @@
 Welcome to the Homelab wiki!
+
+services:
+  flaresolverr:
+    container_name: flaresolverr
+    ports:
+      - 8191:8191
+    environment:
+      - LOG_LEVEL=info
+    restart: unless-stopped
+    image: ghcr.io/flaresolverr/flaresolverr:latest
